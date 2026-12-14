@@ -1,0 +1,108 @@
+/* 【文件用途】视觉设计变量表：在 :root 定义颜色、字号、间距、时长与层级。-- 开头是 CSS 自定义属性，使用时通过 var(--名称) 读取；定义变量本身不会自动改变所有组件。 */
+/* 选择器 :root：:root 指文档根元素，变量可被后代继承。 */
+:root {
+  /* color-scheme：声明适用深/浅色主题，使浏览器内建控件等采用相应配色。 */
+  color-scheme: dark;
+  /* --nt-canvas 定义全局画布背景；oklch(L C H) 分别表示感知亮度、色度、色相角。 */
+  --nt-canvas: oklch(23% 0.035 252);
+  /* --nt-surface 定义基础面板底色；oklch(L C H) 分别表示感知亮度、色度、色相角。 */
+  --nt-surface: oklch(30% 0.047 252);
+  /* --nt-surface-raised 定义抬升面板底色；oklch(L C H) 分别表示感知亮度、色度、色相角。 */
+  --nt-surface-raised: oklch(35% 0.047 252);
+  /* --nt-surface-deep 定义最深背景；oklch(L C H) 分别表示感知亮度、色度、色相角。 */
+  --nt-surface-deep: oklch(19% 0.031 252);
+  /* --nt-paper 定义报告纸张底色；oklch(L C H) 分别表示感知亮度、色度、色相角。 */
+  --nt-paper: oklch(92% 0.012 91);
+  /* --nt-paper-muted 定义较暗纸张底色；oklch(L C H) 分别表示感知亮度、色度、色相角。 */
+  --nt-paper-muted: oklch(84% 0.012 91);
+  /* --nt-ink 定义纸张正文颜色；oklch(L C H) 分别表示感知亮度、色度、色相角。 */
+  --nt-ink: oklch(24% 0.027 252);
+  /* --nt-ink-muted 定义纸张次要文本；oklch(L C H) 分别表示感知亮度、色度、色相角。 */
+  --nt-ink-muted: oklch(47% 0.022 252);
+  /* --nt-text 定义深色面板主要文字；oklch(L C H) 分别表示感知亮度、色度、色相角。 */
+  --nt-text: oklch(94% 0.009 91);
+  /* --nt-text-muted 定义次要文字；oklch(L C H) 分别表示感知亮度、色度、色相角。 */
+  --nt-text-muted: oklch(76% 0.015 222);
+  /* --nt-rule 定义分隔线；oklch(L C H) 分别表示感知亮度、色度、色相角。 */
+  --nt-rule: oklch(48% 0.038 252);
+  /* --nt-rule-strong 定义较强分隔线；oklch(L C H) 分别表示感知亮度、色度、色相角。 */
+  --nt-rule-strong: oklch(68% 0.053 252);
+  /* --nt-logo-coral 定义品牌珊瑚色；oklch(L C H) 分别表示感知亮度、色度、色相角。 */
+  --nt-logo-coral: oklch(70% 0.17 25);
+  /* --nt-teal 定义青色强调；oklch(L C H) 分别表示感知亮度、色度、色相角。 */
+  --nt-teal: oklch(75% 0.13 181);
+  /* --nt-amber 定义琥珀提示色；oklch(L C H) 分别表示感知亮度、色度、色相角。 */
+  --nt-amber: oklch(78% 0.14 76);
+  /* --nt-red 定义红色风险提示；oklch(L C H) 分别表示感知亮度、色度、色相角。 */
+  --nt-red: oklch(53% 0.14 20);
+  /* --nt-focus 定义焦点强调；oklch(L C H) 分别表示感知亮度、色度、色相角。 */
+  --nt-focus: oklch(83% 0.14 181);
+  /* --nt-font-pixel 定义像素字体候选；仅在 var() 引用时生效。 */
+  --nt-font-pixel: "NeuroTrace Pixel", ui-monospace, monospace;
+  /* --nt-font-body 定义正文字体候选；仅在 var() 引用时生效。 */
+  --nt-font-body: "NeuroTrace Pixel", "Microsoft YaHei UI", "Segoe UI", sans-serif;
+  /* --nt-text-2xs 定义字号档位 2xs；rem 相对根字号。 */
+  --nt-text-2xs: 0.625rem;
+  /* --nt-text-xs 定义字号档位 xs；rem 相对根字号。 */
+  --nt-text-xs: 0.75rem;
+  /* --nt-text-sm 定义字号档位 sm；rem 相对根字号。 */
+  --nt-text-sm: 0.875rem;
+  /* --nt-text-base 定义字号档位 base；rem 相对根字号。 */
+  --nt-text-base: 1rem;
+  /* --nt-text-md 定义字号档位 md；rem 相对根字号。 */
+  --nt-text-md: 1.25rem;
+  /* --nt-text-lg 定义字号档位 lg；rem 相对根字号。 */
+  --nt-text-lg: 1.563rem;
+  /* --nt-text-xl 定义字号档位 xl；rem 相对根字号。 */
+  --nt-text-xl: 1.953rem;
+  /* --nt-space-3xs 定义间距档位 3xs；rem 相对根字号。 */
+  --nt-space-3xs: 0.125rem;
+  /* --nt-space-2xs 定义间距档位 2xs；rem 相对根字号。 */
+  --nt-space-2xs: 0.25rem;
+  /* --nt-space-xs 定义间距档位 xs；rem 相对根字号。 */
+  --nt-space-xs: 0.5rem;
+  /* --nt-space-sm 定义间距档位 sm；rem 相对根字号。 */
+  --nt-space-sm: 0.75rem;
+  /* --nt-space-md 定义间距档位 md；rem 相对根字号。 */
+  --nt-space-md: 1rem;
+  /* --nt-space-lg 定义间距档位 lg；rem 相对根字号。 */
+  --nt-space-lg: 1.5rem;
+  /* --nt-space-xl 定义间距档位 xl；rem 相对根字号。 */
+  --nt-space-xl: 2rem;
+  /* --nt-space-2xl 定义间距档位 2xl；rem 相对根字号。 */
+  --nt-space-2xl: 3rem;
+  /* --nt-pixel 定义像素风基准尺寸；rem 相对根字号。 */
+  --nt-pixel: 0.5rem;
+  /* --nt-border 定义常规边框宽度；rem 相对根字号。 */
+  --nt-border: 0.125rem;
+  /* --nt-border-thin 定义细边框宽度；rem 相对根字号。 */
+  --nt-border-thin: 0.0625rem;
+  /* --nt-radius 定义统一圆角；仅在 var() 引用时生效。 */
+  --nt-radius: 0;
+  /* --nt-shadow-pixel 定义无模糊像素阴影；rem 相对根字号。 */
+  --nt-shadow-pixel: 0.25rem 0.25rem 0 var(--nt-surface-deep);
+  /* --nt-dur-micro 定义动画时长档位 micro；ms 为毫秒。 */
+  --nt-dur-micro: 120ms;
+  /* --nt-dur-short 定义动画时长档位 short；ms 为毫秒。 */
+  --nt-dur-short: 220ms;
+  /* --nt-dur-long 定义动画时长档位 long；ms 为毫秒。 */
+  --nt-dur-long: 320ms;
+  /* --nt-ease-out 定义缓动曲线 out；cubic-bezier 指定控制点，决定动画进度随时间的变化。 */
+  --nt-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  /* --nt-ease-in 定义缓动曲线 in；cubic-bezier 指定控制点，决定动画进度随时间的变化。 */
+  --nt-ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  /* --nt-ease-in-out 定义缓动曲线 in-out；cubic-bezier 指定控制点，决定动画进度随时间的变化。 */
+  --nt-ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  /* --nt-z-base 定义堆叠层级 base；仅在 var() 引用时生效。 */
+  --nt-z-base: 1;
+  /* --nt-z-raised 定义堆叠层级 raised；仅在 var() 引用时生效。 */
+  --nt-z-raised: 10;
+  /* --nt-z-dropdown 定义堆叠层级 dropdown；仅在 var() 引用时生效。 */
+  --nt-z-dropdown: 100;
+  /* --nt-z-sticky 定义堆叠层级 sticky；仅在 var() 引用时生效。 */
+  --nt-z-sticky: 200;
+  /* --nt-z-modal 定义堆叠层级 modal；仅在 var() 引用时生效。 */
+  --nt-z-modal: 400;
+  /* --nt-z-toast 定义堆叠层级 toast；仅在 var() 引用时生效。 */
+  --nt-z-toast: 500;
+}

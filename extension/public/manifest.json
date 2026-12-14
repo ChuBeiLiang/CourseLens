@@ -1,0 +1,54 @@
+{
+  "manifest_version": 3,
+  "name": "CourseLens · 教程调查小助手",
+  "description": "自动读取已加载的字幕及评论，提供营销线索和来源候选。",
+  "version": "0.3.1",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8765/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.bilibili.com/*"
+      ],
+      "js": [
+        "collector.js"
+      ],
+      "world": "MAIN",
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://www.bilibili.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "index.html",
+        "assets/*",
+        "pets/*"
+      ],
+      "matches": [
+        "https://www.bilibili.com/*"
+      ]
+    }
+  ],
+  "action": {
+    "default_title": "CourseLens 设置与历史",
+    "default_popup": "index.html"
+  },
+  "options_page": "index.html"
+}

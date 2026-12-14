@@ -1,0 +1,50 @@
+{
+  "dataset_kind": "标签来源见各样例；默认集为合成样例，不是实际用户视频准确率",
+  "dataset_sha256": "31ef75a4d762af8d93c0a2935112db771e7588a2f88300f800f0e61795e1870e",
+  "predictions_sha256": null,
+  "versions": {
+    "prompt": "marketing-direct-v3",
+    "prompt_sha256": "ee0d62ad0e4b10e90e4e22c11541436f2b85df3f21f2e769dd63b0d612202c5b",
+    "validation": "quote-coverage-v2"
+  },
+  "splits": {
+    "development": {
+      "samples": 6,
+      "predictions": 0,
+      "structure_valid": 0,
+      "quotes": 0,
+      "quotes_matched": 0,
+      "semantic_correct": 0,
+      "structure_rate": null,
+      "quote_match_rate": null,
+      "label_agreement": null,
+      "confusion": {},
+      "false_positive": 0,
+      "negative_denominator": 0,
+      "false_negative": 0,
+      "positive_denominator": 0,
+      "abstentions": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null
+    },
+    "holdout": {
+      "samples": 5,
+      "predictions": 0,
+      "structure_valid": 0,
+      "quotes": 0,
+      "quotes_matched": 0,
+      "semantic_correct": 0,
+      "structure_rate": null,
+      "quote_match_rate": null,
+      "label_agreement": null,
+      "confusion": {},
+      "false_positive": 0,
+      "negative_denominator": 0,
+      "false_negative": 0,
+      "positive_denominator": 0,
+      "abstentions": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null
+    }
+  }
+}

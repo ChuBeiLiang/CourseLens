@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-25",
+  "python": "3.9.23 (main, Jun  5 2025, 13:25:08) [MSC v.1929 64 bit (AMD64)]",
+  "executable": "C:\\Users\\lwh\\.conda\\envs\\lorat\\python.exe",
+  "packages": {
+    "fastapi": "0.128.8",
+    "uvicorn": "0.39.0",
+    "pydantic": "2.11.7",
+    "SQLAlchemy": null,
+    "PyMySQL": null,
+    "greenlet": null,
+    "httpx": "0.28.1",
+    "pytest": null,
+    "python-dotenv": "1.2.1"
+  },
+  "sha256": {
+    "backend/app.py": "19fb323f3b28ae83c3f83130e8e6ea85249f25003591b9ec5629aaad8fc4c1f7",
+    "backend/core.py": "05b0016b6cd176d9aaa89f09e749de8d3819443e8152a3e220dbf6971e48fd6a",
+    "backend/local_server.py": "9610ff3ed0b2d5255581fd90c971b9632e634dfcf991960ef7dc87bf1ea5af0c",
+    "backend/providers.py": "d7693f3e55d36504558281bd701128c88160b04f248b6b2cc4fbd24a343d79c3",
+    "backend/service.py": "df1311531b6e678bd40be36fb94c49b22b01ec29698fa67092ebec521b4b2459",
+    "extension/runtime/background.js": "4b8f522478c92af73e86d8c937f4b49b4b27be238f20f1cb8767701e79caa95a",
+    "extension/runtime/capture-utils.js": "c539a4bb5fb4a082ef395ed459c8cc8f709cb78b5fed2d017fd0b3971a336b9e",
+    "extension/runtime/collector.js": "6412cccc3886218752228bf6f83a0e883fe958194bb41f4106eb68f31cb34753",
+    "extension/runtime/content.js": "4bf8ff28ca99f88d7c015137e24bf35cd71cd48b29355d8dcf6bcc9c49c68e90",
+    "extension/runtime/index.html": "150900c32b1f78fd3a2a612058bc72dc724f10c5946c2f1fae84dcf785785764",
+    "extension/runtime/ui.js": "3c9aa0fd9cba6b73f56c2f496591df9af258c17fb7d6d74d597b6d0db0778793",
+    "extension/public/manifest.json": "a413e02245a2f5569c01e71806d83f1208c72ee9ae2d037f6081884726b694c8",
+    "build-offline.py": "0676a313458939d2233f2e077a4177a2f3ccc93f597fadf156cb194b5577eaf6",
+    "start-local.cmd": "490bd5a7ade814d4df4c4c793bd6a0362275e9e8a6ac7a6c4155fe3177c04dd3",
+    "start-backend.ps1": "c886bd83c28bcdf7c97a85fd5bfff33759ecd81fe8b201e2fbf3e2a3fe5c42dc",
+    "backend/requirements.txt": "393219140194038291b330f262875cb81a4718b08c1df58c0c5a31995353efb8"
+  }
+}

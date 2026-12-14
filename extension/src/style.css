@@ -1,0 +1,306 @@
+/* React panel layout; shared colors are imported from tokens.css. */
+@import './tokens.css';
+/* STEP 11：新版可读界面在文件末尾导入的ui.css中定义；旧样式保留供学习对照。 */
+.coverage-grid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:8px;
+  margin:16px 0
+}
+.coverage-item {
+  background:#193345;
+  border:1px solid #35556b;
+  border-radius:10px;
+  padding:10px 7px;
+  display:grid;
+  gap:6px;
+  text-align:center
+}
+.coverage-item strong {
+  font-size:12px;
+  font-weight:500;
+  overflow-wrap:anywhere
+}
+.video-title {
+  line-height:1.6;
+  font-size:16px!important
+}
+.main-action {
+  width:100%;
+  margin-right:0!important;
+  padding:13px!important
+}
+.sub-actions {
+  display:flex;
+  justify-content:flex-end;
+  margin-top:8px
+}
+.sub-actions button {
+  font-size:12px;
+  padding:5px 8px;
+  border:0;
+  background:none
+}
+.result-tabs {
+  display:flex;
+  gap:5px;
+  margin:14px 0;
+  flex-wrap:wrap
+}
+.result-tabs button {
+  padding:7px 8px;
+  font-size:12px
+}
+.result-tabs .active {
+  border-color:#42d3c6;
+  color:#42d3c6
+}
+article>a {
+  display:block;
+  margin-top:10px
+}
+details>p {
+  max-height:240px;
+  overflow:auto
+}
+details[open] {
+  padding-bottom:8px
+}
+:root {
+  font-family:'Microsoft YaHei UI','Segoe UI',sans-serif;
+  color:#e9f3f0;
+  background:#102332;
+  color-scheme:dark;
+  font-size:14px
+}
+* {
+  box-sizing:border-box
+}
+body {
+  margin:0;
+  min-width:320px
+}
+main {
+  max-width:900px;
+  margin:auto
+}
+header {
+  padding:18px 18px 0;
+  background:#142b40;
+  border-bottom:1px solid #35556b;
+  position:sticky;
+  top:0;
+  z-index:1
+}
+.brand {
+  display:flex;
+  align-items:center;
+  gap:8px;
+  color:#42d3c6
+}
+.brand strong {
+  font-size:21px;
+  letter-spacing:.5px
+}
+.brand small {
+  margin-left:auto;
+  color:#a6bdc9;
+  font-size:11px
+}
+nav {
+  display:flex;
+  gap:18px;
+  margin-top:15px
+}
+button {
+  cursor:pointer;
+  font:inherit;
+  border:1px solid #45677c;
+  background:#213c50;
+  color:#e9f3f0;
+  border-radius:10px;
+  padding:9px 12px
+}
+button:hover {
+  border-color:#42d3c6
+}
+button:focus-visible,a:focus-visible,summary:focus-visible {
+  outline:2px solid #42d3c6;
+  outline-offset:3px
+}
+button:disabled {
+  opacity:.55;
+  cursor:wait
+}
+nav button {
+  border:0;
+  background:none;
+  border-radius:0;
+  padding:10px 8px;
+  color:#afc3ce
+}
+nav .active {
+  border-bottom:3px solid #42d3c6;
+  color:#42d3c6
+}
+section {
+  padding:20px;
+  border-bottom:1px solid #35556b
+}
+h1 {
+  font-size:20px;
+  margin:0 0 8px
+}
+h2 {
+  font-size:18px;
+  margin:0 0 14px
+}
+h3 {
+  font-size:15px;
+  margin-top:24px
+}
+p,li {
+  line-height:1.7;
+  overflow-wrap:anywhere
+}
+label {
+  display:block;
+  margin:16px 0 10px;
+  line-height:1.6;
+  font-size:12px;
+  color:#bfd2d8
+}
+input,textarea {
+  width:100%;
+  border:1px solid #45677c;
+  border-radius:10px;
+  background:#0c1c28;
+  color:#e9f3f0;
+  padding:10px;
+  font:14px/1.6 'Microsoft YaHei UI',sans-serif;
+  margin-top:6px
+}
+textarea {
+  min-height:90px;
+  resize:vertical
+}
+input:focus,textarea:focus {
+  outline:2px solid #42d3c6
+}
+.primary {
+  background:#42d3c6;
+  color:#102332;
+  font-weight:bold;
+  border-color:#42d3c6;
+  margin:10px 8px 0 0
+}
+.muted,small {
+  font-size:12px;
+  color:#a9c0ca
+}
+.intro {
+  display:flex;
+  align-items:center;
+  gap:12px
+}
+.intro img {
+  width:65px;
+  height:75px;
+  object-fit:contain
+}
+.intro p {
+  margin:0;
+  color:#a9c0ca
+}
+.tag {
+  display:inline-block;
+  background:#3c372a;
+  color:#ffd37a;
+  border-radius:6px;
+  padding:4px 7px;
+  font-size:11px
+}
+.report-head {
+  display:flex;
+  align-items:center;
+  justify-content:space-between
+}
+.report-head h2 {
+  margin:0
+}
+article {
+  background:#eeeade;
+  color:#243443;
+  padding:15px;
+  border-radius:12px;
+  margin:12px 0;
+  box-shadow:0 3px 0 #07131c
+}
+article small {
+  color:#506473
+}
+article p {
+  font-size:13px
+}
+article a {
+  color:#005c6e;
+  font-weight:bold
+}
+blockquote {
+  margin:12px 0;
+  border-left:3px solid #0d9c92;
+  padding-left:10px;
+  white-space:pre-wrap;
+  overflow-wrap:anywhere
+}
+.source-text {
+  white-space:pre-wrap
+}
+details {
+  margin:14px 0
+}
+summary {
+  cursor:pointer;
+  line-height:1.7
+}
+pre {
+  white-space:pre-wrap;
+  overflow-wrap:anywhere;
+  font-size:11px
+}
+.error,.warning {
+  padding:12px;
+  background:#513130;
+  color:#ffe3d0;
+  border-left:3px solid #ef9b81;
+  margin:12px
+}
+.actions {
+  display:flex;
+  gap:8px
+}
+.history {
+  display:block;
+  width:100%;
+  margin:8px 0;
+  text-align:left
+}
+footer {
+  padding:20px;
+  text-align:center;
+  font-size:10px;
+  color:#a9c0ca
+}
+@media(prefers-reduced-motion:reduce) {
+  * {
+    scroll-behavior:auto!important
+  }
+}
+@media print {
+  header,button,footer {
+    display:none
+  }
+  section {
+    break-inside:avoid
+  }
+}

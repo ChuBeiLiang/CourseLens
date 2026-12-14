@@ -1,0 +1,130 @@
+{
+  "dataset_sha256": "ffe6c5ae3c6a14fed6cafeda27afefc9a32af0e26418919c691fc5f6b5847169",
+  "dataset_kind": "默认是合成教学/故障场景，不是真实视频人工标注准确率",
+  "modes": {
+    "baseline": {
+      "development": {
+        "samples": 4,
+        "predictions": 0,
+        "material_mismatch": 0,
+        "structure_valid": 0,
+        "quotes": 0,
+        "quotes_matched": 0,
+        "label_denominators": {},
+        "label_agreement": {
+          "marketing": null,
+          "identity": null,
+          "title_analysis": null
+        },
+        "confusion": {},
+        "structure_rate": null,
+        "quote_match_rate": null,
+        "known_total_tokens": null,
+        "active_execution_duration_ms": [],
+        "latency_summary_ms": {
+          "samples": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null
+        },
+        "end_to_end_ms_including_queue_and_retry_waits": [],
+        "tool_execution_success_rate": null,
+        "configured_cost_estimates": [],
+        "versions_seen": [],
+        "mixed_versions": false
+      },
+      "holdout": {
+        "samples": 4,
+        "predictions": 0,
+        "material_mismatch": 0,
+        "structure_valid": 0,
+        "quotes": 0,
+        "quotes_matched": 0,
+        "label_denominators": {},
+        "label_agreement": {
+          "marketing": null,
+          "identity": null,
+          "title_analysis": null
+        },
+        "confusion": {},
+        "structure_rate": null,
+        "quote_match_rate": null,
+        "known_total_tokens": null,
+        "active_execution_duration_ms": [],
+        "latency_summary_ms": {
+          "samples": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null
+        },
+        "end_to_end_ms_including_queue_and_retry_waits": [],
+        "tool_execution_success_rate": null,
+        "configured_cost_estimates": [],
+        "versions_seen": [],
+        "mixed_versions": false
+      }
+    },
+    "agent": {
+      "development": {
+        "samples": 4,
+        "predictions": 0,
+        "material_mismatch": 0,
+        "structure_valid": 0,
+        "quotes": 0,
+        "quotes_matched": 0,
+        "label_denominators": {},
+        "label_agreement": {
+          "marketing": null,
+          "identity": null,
+          "title_analysis": null
+        },
+        "confusion": {},
+        "structure_rate": null,
+        "quote_match_rate": null,
+        "known_total_tokens": null,
+        "active_execution_duration_ms": [],
+        "latency_summary_ms": {
+          "samples": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null
+        },
+        "end_to_end_ms_including_queue_and_retry_waits": [],
+        "tool_execution_success_rate": null,
+        "configured_cost_estimates": [],
+        "versions_seen": [],
+        "mixed_versions": false
+      },
+      "holdout": {
+        "samples": 4,
+        "predictions": 0,
+        "material_mismatch": 0,
+        "structure_valid": 0,
+        "quotes": 0,
+        "quotes_matched": 0,
+        "label_denominators": {},
+        "label_agreement": {
+          "marketing": null,
+          "identity": null,
+          "title_analysis": null
+        },
+        "confusion": {},
+        "structure_rate": null,
+        "quote_match_rate": null,
+        "known_total_tokens": null,
+        "active_execution_duration_ms": [],
+        "latency_summary_ms": {
+          "samples": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null
+        },
+        "end_to_end_ms_including_queue_and_retry_waits": [],
+        "tool_execution_success_rate": null,
+        "configured_cost_estimates": [],
+        "versions_seen": [],
+        "mixed_versions": false
+      }
+    }
+  }
+}

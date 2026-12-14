@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-01",
+  "phase": "STEP 10",
+  "versions": {
+    "prompt": "investigator-tools-v1",
+    "prompt_sha256": "860dddd8e0946bd0faaa3591992726e6244d20258d0397a9d0a306cd2ec2253b",
+    "tools_sha256": "6b81764121f8f1c8a22c590ff85d069afe960c67274840c3e744dbdcf1b1e222",
+    "agent": "bounded-tools-v1",
+    "report": "3",
+    "validation": "agent-evidence-v1"
+  },
+  "validation": {
+    "sqlite_api_pytest_passed": 40,
+    "mysql_isolated_pytest_passed": 40,
+    "react_server_render_pytest_passed": 1,
+    "typescript_and_production_build": "passed",
+    "built_extension_proxy_to_real_loopback_http": "passed",
+    "live_browser_end_to_end": "not_run",
+    "live_paid_tool_call_probe": "not_run",
+    "paid_provider_calls": 0
+  },
+  "cases": [
+    "tool argument strictness and unknown names",
+    "keyword/context evidence windows",
+    "bounded previews and candidate URLs",
+    "cache and repeated calls",
+    "source snapshots and one finite retry",
+    "public address/redirect checks",
+    "GB2312 HTML and Unicode URL handling",
+    "same-name and missing official evidence",
+    "ordinary-comment attribution",
+    "preserved anti-scam negative fixture",
+    "partial-title, series and outcome limits",
+    "multiple tool_calls and tool_call_id continuation",
+    "model failure and finite stop",
+    "usage across requests, missing usage and configured price estimates",
+    "agent and baseline HTTP execution",
+    "trace API, complete export, raw output preservation",
+    "long text and 8-table ORM snapshot migration",
+    "restart and compensation",
+    "same-material saved-report pairing and unknown metrics",
+    "React marketing/identity/title sections"
+  ],
+  "production_schema": {
+    "added_tables": [
+      "agent_calls",
+      "source_documents"
+    ],
+    "existing_run_count_after_initialization": 3,
+    "current_run_count": 3,
+    "old_reports_rewritten": false
+  },
+  "temporary_test_source": "removed after validation",
+  "temporary_mysql_database": "removed",
+  "evaluation": "8 synthetic learning/failure scenarios; no real model accuracy claimed"
+}

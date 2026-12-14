@@ -1,0 +1,29 @@
+# 文件用途：Git 忽略规则，不会删除现有文件，也不会自动取消已跟踪文件。
+# 语法：末尾 / 匹配目录，* 匹配任意字符；# 是注释。
+# 本地 API 配置，不纳入版本控制。
+.env
+# 虚拟环境目录，依赖由命令重新安装。
+.venv/
+# Python 自动生成的字节码缓存目录。
+__pycache__/
+# pytest 运行缓存。
+.pytest_cache/
+# 所有 SQLite 数据库文件，可能包含用户材料。
+*.sqlite3
+# npm 安装的依赖目录。
+node_modules/
+# 扩展构建输出，可由 build-extension.ps1 或 npm run build 重建。
+extension/dist/
+# 本地构建和本次注释校验的临时文件。
+.build-tmp/
+# 本地后端连接口令文件。
+backend/local-token.txt
+# 后台故障补偿记录（本机运行数据）。
+*.sqlite3.failures/
+backend/orm-failures/
+backend/backups/
+*.instance.lock
+*.legacy-imported
+backend/evaluation/*results*.json
+
+.vscode/

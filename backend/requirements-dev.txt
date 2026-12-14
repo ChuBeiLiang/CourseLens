@@ -1,0 +1,4 @@
+# STEP 13：正式离线测试依赖；真实模型评测仍需显式允许付费调用。
+-r requirements.txt
+pytest==8.4.2
+httpx==0.28.1

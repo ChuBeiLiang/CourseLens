@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-30",
+  "python_environment": "lorat Python 3.9.23",
+  "mysql_version": "8.4.13",
+  "sqlite_integration_groups_passed": 17,
+  "mysql_integration_groups_passed": 16,
+  "scope": "Isolated mechanism checks, not model accuracy or browser acceptance",
+  "checks": [
+    "8 concurrent same-key HTTP submissions: one run, one quota; different content 409",
+    "Durable dispatcher and not-configured outcome, no provider calls",
+    "Categories, uniqueness, filters, counts and PATCH omission/null",
+    "Review separate from original model output; complete export",
+    "Explicit stage attempts and no replay of successful analysis",
+    "Soft deletion excludes records and does not refund quota",
+    "Database foreign-key enforcement and transaction rollback",
+    "Read-only legacy migration, backup, stable IDs and repeat import",
+    "Restart marks started calls interrupted",
+    "Queue capacity, queued recovery and single-instance OS lock",
+    "8 direct concurrent database transactions: one remaining quota, seven 429",
+    "Compensation restores committed phase output and deduplicates errors",
+    "Concurrent retries cannot exceed shared queue capacity",
+    "Offline split separation and unknown metrics without predictions",
+    "Full ORM SQLite to SQLite migration preserves steps, reviews and soft deletion (SQLite suite only)",
+    "MySQL table and index DDL compilation (supplementary check)",
+    "Built background.js with Chrome API stubs -> real loopback HTTP -> FastAPI -> database"
+  ],
+  "production_migration": {
+    "target_database": "courselens",
+    "source": "backend/courselens.sqlite3",
+    "inserted": 1,
+    "second_import_inserted": 0,
+    "verified_equal": ["id", "payload", "result", "events", "created"],
+    "source_sha256_unchanged": true,
+    "backup_directory": "backend/backups",
+    "lifespan_list_detail_export_read_checks": "passed"
+  },
+  "frontend": {
+    "typescript_and_production_build": "passed",
+    "dist_updated_from_source": true,
+    "actual_chrome_bilibili_end_to_end": "not verified: browser host unavailable and native window state capture failed on minimized windows"
+  },
+  "paid_provider_calls": 0,
+  "real_model_accuracy": null,
+  "real_video_human_labelled_dataset": "not completed",
+  "temporary_test_source": "deleted after validation",
+  "temporary_mysql_database": "dropped after validation",
+  "retained_product_tools": ["database initialization", "migration", "offline evaluation", "build"]
+}

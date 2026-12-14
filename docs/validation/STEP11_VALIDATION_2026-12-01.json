@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-01",
+  "stage": "STEP11",
+  "versions": {
+    "prompt": "investigator-tools-v2-readable",
+    "prompt_sha256": "2d538c70afa06060665c6a910755327846e3f1f847b606b0e3532abc4ac1aaf2",
+    "tools_sha256": "6b81764121f8f1c8a22c590ff85d069afe960c67274840c3e744dbdcf1b1e222",
+    "agent": "bounded-tools-v1",
+    "report": "3",
+    "validation": "agent-evidence-v1"
+  },
+  "checks": {
+    "sqlite_api_tests": {
+      "passed": 7
+    },
+    "isolated_mysql_api_tests": {
+      "passed": 7,
+      "database_removed": true
+    },
+    "react_ssr_acceptance_groups": {
+      "passed": 6
+    },
+    "typescript": "passed",
+    "production_build": "passed",
+    "actual_browser_visual_interaction": "not_verified: browser host unavailable and native windows minimized",
+    "paid_provider_calls": 0,
+    "production_db_test_writes": 0
+  },
+  "temporary_test_sources": "removed after verification",
+  "prior_documents_preserved": true,
+  "legacy_ui_snapshot": "docs/legacy/STEP11_UI_BEFORE.txt",
+  "live_model_semantic_quality": "not_verified"
+}

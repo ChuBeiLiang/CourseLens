@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-01",
+  "stage": "STEP12",
+  "extension_version": "0.3.1",
+  "checks": {
+    "typescript": "passed",
+    "production_build": "passed",
+    "built_background_to_real_http_and_isolated_sqlite": {
+      "tests_passed": 1,
+      "cases": [
+        "history list/contains/exact",
+        "category statistics",
+        "detail/steps/reviews/export",
+        "favorite persistence",
+        "review append preserves model report",
+        "invalid route rejection",
+        "legacy whitelist default query compatibility"
+      ]
+    },
+    "react_ssr_groups_passed": 9,
+    "real_chrome": {
+      "old_interface_error_reproduced": true,
+      "history_restored_records": 9,
+      "exact_uploader_search_matches": 1,
+      "open_saved_report": "passed",
+      "identity_result_only": "passed",
+      "personal_records_and_execution_workspaces": "passed",
+      "unsaved_note_preserved_across_tabs": "passed; temporary draft cleared without saving",
+      "visual_screenshots": "inspected report and personal-record cards"
+    },
+    "paid_provider_calls": 0,
+    "production_test_record_writes": 0
+  },
+  "not_verified": [
+    "all narrow embedded panel screenshots",
+    "all real-account mutating button flows (isolated DB verified instead)"
+  ],
+  "assets": [
+    "assets/index-D1sW2IbS.js",
+    "assets/index-uKJeqOej.css"
+  ],
+  "background_sha256": "f4e70db777cb607846793866e0108a00a39aa389e6b6954f96c1108175aec343",
+  "temporary_test_code": "removed after verification",
+  "prior_documents_preserved": true
+}

@@ -1,0 +1,12 @@
+# 后端运行依赖，要求Python >=3.10。开发/测试安装requirements-dev.txt。
+# FastAPI是唯一HTTP入口；配置由config.py读取，不依赖python-dotenv。
+fastapi==0.128.8
+pydantic==2.11.7
+uvicorn==0.39.0
+# SQLAlchemy与正式MySQL驱动；依赖安装由开发者显式执行。
+SQLAlchemy==2.0.44
+PyMySQL==1.1.2
+greenlet==3.2.4
+# STEP 13：Python >=3.10；LangGraph只负责图编排，继续复用已有阿里云HTTP适配。
+langgraph==1.2.24
+langgraph-checkpoint==4.3.2
